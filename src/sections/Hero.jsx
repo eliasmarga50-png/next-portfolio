@@ -1,0 +1,34 @@
+import ActionLink from '../components/ActionLink.jsx'
+import Image from 'next/image'
+import { personalInfo } from '../data/personalInfo.js'
+
+export default function Hero() {
+  return (
+    <section className="hero-section" id="home" aria-labelledby="hero-heading">
+      <div className="page-shell hero-layout">
+        <div className="hero-copy">
+          <p className="eyebrow hero-eyebrow"></p>
+          <h1 id="hero-heading">
+            Building <br />
+            <span>softwares that solve real problems</span>
+          </h1>
+          <p className="hero-introduction">Hello, I’m {personalInfo.name}. {personalInfo.introduction}</p>
+          <p className="hero-role">{personalInfo.role}</p>
+          <div className="hero-actions">
+            <ActionLink href="#projects">Explore projects <span aria-hidden="true">↘</span></ActionLink>
+            <ActionLink href="#contact" variant="secondary">Get in touch</ActionLink>
+            <ActionLink href={personalInfo.cvDocument} variant="secondary" download>
+              Download CV <span aria-hidden="true">↓</span>
+            </ActionLink>
+          </div>
+        </div>
+        <div className="hero-portrait-wrap">
+          <div className="hero-portrait-frame">
+            <Image className="hero-portrait" src={personalInfo.profileImage} alt="Portrait of Elias Marga" width={900} height={1100} priority />
+          </div>
+        </div>
+      </div>
+      <a className="hero-scroll" href="#about">Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
+  )
+}

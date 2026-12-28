@@ -1,12 +1,17 @@
 import Navigation from '../src/components/Navigation.jsx'
 import SiteFooter from '../src/components/SiteFooter.jsx'
+import About from '../src/sections/About.jsx'
+import Hero from '../src/sections/Hero.jsx'
 
 export default function HomePage() {
   return (
     <>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Navigation />
-      <main id="main-content" />
+      <main id="main-content">
+        <Hero />
+        <About />
+      </main>
       <SiteFooter />
     </>
   )
