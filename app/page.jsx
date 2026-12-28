@@ -2,6 +2,7 @@ import Navigation from '../src/components/Navigation.jsx'
 import SiteFooter from '../src/components/SiteFooter.jsx'
 import About from '../src/sections/About.jsx'
 import Hero from '../src/sections/Hero.jsx'
+import Skills from '../src/sections/Skills.jsx'
 
 export default function HomePage() {
   return (
@@ -11,6 +12,7 @@ export default function HomePage() {
       <main id="main-content">
         <Hero />
         <About />
+        <Skills />
       </main>
       <SiteFooter />
     </>
