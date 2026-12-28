@@ -1,6 +1,7 @@
 import Navigation from '../src/components/Navigation.jsx'
 import SiteFooter from '../src/components/SiteFooter.jsx'
 import About from '../src/sections/About.jsx'
+import Contact from '../src/sections/Contact.jsx'
 import CurrentlyBuilding from '../src/sections/CurrentlyBuilding.jsx'
 import Hero from '../src/sections/Hero.jsx'
 import PlannedProjects from '../src/sections/PlannedProjects.jsx'
@@ -19,6 +20,7 @@ export default function HomePage() {
         <Projects />
         <CurrentlyBuilding />
         <PlannedProjects />
+        <Contact />
       </main>
       <SiteFooter />
     </>
