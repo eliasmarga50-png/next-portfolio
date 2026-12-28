@@ -64,3 +64,51 @@ export const completedProjects = [
     statusLabel: 'Completed',
   },
 ]
+
+export const buildingProjects = [
+  {
+    name: 'AI-Assisted E-commerce Platform',
+    description: 'An online shopping platform connecting buyers and sellers with AI-assisted shopping capabilities.',
+    technologies: ['Python', 'Django', 'HTML', 'PostgreSQL'],
+    repository: 'https://github.com/eliasmarga50-png/AI_Integrated_Ecommerce_Platform',
+    status: 'building',
+    statusLabel: 'Currently building',
+  },
+  {
+    name: 'AI Video Editor Interface',
+    description: 'A Flutter mobile interface for video generation and automatic editing.',
+    technologies: ['Flutter', 'Dart'],
+    repository: 'https://github.com/eliasmarga50-png/video_editor_interface',
+    status: 'building',
+    statusLabel: 'Currently building',
+  },
+  {
+    name: 'Video Editor Backend',
+    description: 'A backend application supporting video generation and editing functionality.',
+    technologies: ['Node.js', 'Express.js', 'PostgreSQL'],
+    repository: 'https://github.com/eliasmarga50-png/video_editor_interface_backend',
+    status: 'building',
+    statusLabel: 'Currently building',
+  },
+]
+
+export const plannedProjects = [
+  {
+    name: 'Online Complaint System for Students',
+    description: 'A university complaint management platform allowing students to submit academic and campus-related complaints to a committee.',
+    technologies: ['Python', 'Django', 'HTML', 'SQLite'],
+    repository: 'https://github.com/eliasmarga50-png/Online_Compliant_For_Students',
+    status: 'planned',
+    statusLabel: 'Planned',
+  },
+  {
+    name: 'Iqub Platform',
+    description: 'A platform intended to automate traditional Iqub operations and make payments easier.',
+    technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Postman', 'Git', 'GitHub'],
+    repository: 'https://github.com/eliasmarga50-png/pro',
+    status: 'planned',
+    statusLabel: 'Planned',
+  },
+]
+
+export const allProjects = [...completedProjects, ...buildingProjects, ...plannedProjects]
