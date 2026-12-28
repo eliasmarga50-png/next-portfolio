@@ -327,6 +327,7 @@
   }
 
   .primary-navigation a {
+    min-height: 44px;
     padding: 0.65rem 0;
   }
 

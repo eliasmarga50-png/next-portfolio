@@ -50,8 +50,8 @@ export default function Navigation() {
           aria-controls="primary-navigation"
           onClick={() => setIsMenuOpen((menuOpen) => !menuOpen)}
         >
-          <span />
-          <span />
+          <span aria-hidden="true" />
+          <span aria-hidden="true" />
         </button>
         <nav
           className={`primary-navigation${isMenuOpen ? ' is-open' : ''}`}
