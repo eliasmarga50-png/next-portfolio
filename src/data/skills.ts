@@ -1,3 +1,5 @@
+import type { SkillGroup } from '../types/portfolio'
+
 export const skillGroups = [
   {
     category: 'Frontend development',
@@ -19,4 +21,4 @@ export const skillGroups = [
     category: 'Tools',
     skills: ['Git', 'GitHub', 'VS Code', 'Postman', 'Termux', 'Android Studio'],
   },
-]
+] satisfies SkillGroup[]

@@ -1,3 +1,5 @@
+import type { PersonalInfo } from '../types/portfolio'
+
 export const personalInfo = {
   name: 'Elias Marga',
   role: 'AI-Powered Full-Stack & Mobile Developer',
@@ -16,5 +18,4 @@ export const personalInfo = {
   
 profileImage: '/next-portfolio/images/profile1.jpg',
 cvDocument: '/next-portfolio/documents/Elias-Marga-CV.pdf',
-
-}
+} satisfies PersonalInfo
