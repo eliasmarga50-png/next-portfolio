@@ -1,5 +1,5 @@
-import ProjectCard from '../components/ProjectCard.jsx'
-import { buildingProjects } from '../data/projects.js'
+import ProjectCard from '../components/ProjectCard'
+import { buildingProjects } from '../data/projects'
 
 export default function CurrentlyBuilding() {
   return (
