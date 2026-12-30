@@ -1,4 +1,8 @@
-export default function ProjectCard({ project }) {
+import type { Project } from '../types/portfolio'
+
+type ProjectCardProps = { project: Project }
+
+export default function ProjectCard({ project }: ProjectCardProps) {
   return (
     <article className="project-card">
       <div className="project-card__topline">
@@ -20,7 +24,7 @@ export default function ProjectCard({ project }) {
           target="_blank"
           rel="noreferrer"
         >
-          View repository <span aria-hidden="true">↗</span>
+          View repository <span aria-hidden="true">?</span>
         </a>
       )}
     </article>
