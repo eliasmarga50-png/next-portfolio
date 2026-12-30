@@ -1,6 +1,6 @@
-import ActionLink from '../components/ActionLink.jsx'
-import SocialLinks from '../components/SocialLinks.jsx'
-import { personalInfo } from '../data/personalInfo.js'
+import ActionLink from '../components/ActionLink'
+import SocialLinks from '../components/SocialLinks'
+import { personalInfo } from '../data/personalInfo'
 
 export default function Contact() {
   return (

@@ -1,6 +1,6 @@
-import ActionLink from '../components/ActionLink.jsx'
+import ActionLink from '../components/ActionLink'
 import Image from 'next/image'
-import { personalInfo } from '../data/personalInfo.js'
+import { personalInfo } from '../data/personalInfo'
 
 export default function Hero() {
   return (
