@@ -1,4 +1,4 @@
-import { personalInfo } from '../data/personalInfo.js'
+import { personalInfo } from '../data/personalInfo'
 
 const profileFacts = [
   { value: '1+', label: 'Year of experience' },

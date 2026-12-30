@@ -1,5 +1,5 @@
-import SkillCard from '../components/SkillCard.jsx'
-import { skillGroups } from '../data/skills.js'
+import SkillCard from '../components/SkillCard'
+import { skillGroups } from '../data/skills'
 
 export default function Skills() {
   return (

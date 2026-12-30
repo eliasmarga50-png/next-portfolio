@@ -1,3 +1,5 @@
+import type { Project } from '../types/portfolio'
+
 export const completedProjects = [
   {
     name: 'AI Education Platform',
@@ -63,7 +65,7 @@ export const completedProjects = [
     status: 'completed',
     statusLabel: 'Completed',
   },
-]
+] satisfies Project[]
 
 export const buildingProjects = [
   {
@@ -90,7 +92,7 @@ export const buildingProjects = [
     status: 'building',
     statusLabel: 'Currently building',
   },
-]
+] satisfies Project[]
 
 export const plannedProjects = [
   {
@@ -109,6 +111,6 @@ export const plannedProjects = [
     status: 'planned',
     statusLabel: 'Planned',
   },
-]
+] satisfies Project[]
 
-export const allProjects = [...completedProjects, ...buildingProjects, ...plannedProjects]
+export const allProjects: Project[] = [...completedProjects, ...buildingProjects, ...plannedProjects]

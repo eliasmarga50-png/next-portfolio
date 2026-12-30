@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react'
 
-const navigationItems = [
+type NavigationItem = { label: string; href: `#${string}` }
+
+const navigationItems: NavigationItem[] = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
@@ -14,17 +16,18 @@ const navigationItems = [
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [activeSection, setActiveSection] = useState('home')
-  const menuButtonRef = useRef(null)
+  const menuButtonRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
     const sections = navigationItems
-      .map((item) => document.querySelector(item.href))
-      .filter(Boolean)
+      .map((item) => document.querySelector<HTMLElement>(item.href))
+      .filter((section): section is HTMLElement => section !== null)
     const observer = new IntersectionObserver((entries) => {
       const visibleSections = entries
         .filter((entry) => entry.isIntersecting)
         .sort((first, second) => second.intersectionRatio - first.intersectionRatio)
-      if (visibleSections[0]) setActiveSection(visibleSections[0].target.id)
+      const active = visibleSections[0]?.target
+      if (active instanceof HTMLElement) setActiveSection(active.id)
     }, { rootMargin: '-18% 0px -62% 0px', threshold: [0, 0.2, 0.5, 0.8] })
 
     sections.forEach((section) => observer.observe(section))

@@ -1,4 +1,10 @@
-export default function SkillCard({ category, skills, index }) {
+type SkillCardProps = {
+  category: string
+  skills: string[]
+  index: number
+}
+
+export default function SkillCard({ category, skills, index }: SkillCardProps) {
   return (
     <article className="skill-card">
       <span className="eyebrow">{String(index + 1).padStart(2, '0')}</span>

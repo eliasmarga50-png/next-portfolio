@@ -1,5 +1,5 @@
-import ProjectCard from '../components/ProjectCard.jsx'
-import { plannedProjects } from '../data/projects.js'
+import ProjectCard from '../components/ProjectCard'
+import { plannedProjects } from '../data/projects'
 
 export default function PlannedProjects() {
   return (
